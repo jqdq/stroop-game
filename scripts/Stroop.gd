@@ -21,6 +21,7 @@ func _findMismatchingColorIds():
 
 func _performStroop():
 	%TimeToNext.stop()
+	get_tree().paused = true
 	var choice = self._findMismatchingColorIds()
 	var color = COLORS[choice[0]]
 	var color_name = COLOR_NAMES[choice[1]]
@@ -40,6 +41,7 @@ func _scheduleNext():
 func _endStroop():
 	%TimeLeft.stop()
 	self.hide()
+	get_tree().paused = false
 	_scheduleNext()
 	
 func _failStroop():
