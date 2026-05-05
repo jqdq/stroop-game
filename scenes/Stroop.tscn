@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bfpmr2uwq2frt"]
+
+[ext_resource type="Script" uid="uid://1o8cmnpxtj32" path="res://scripts/Stroop.gd" id="1_ubrhk"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lgvrk"]
+font_size = 32
+
+[node name="Stroop" type="CanvasLayer" unique_id=1913488000]
+process_mode = 3
+script = ExtResource("1_ubrhk")
+
+[node name="Bg" type="ColorRect" parent="." unique_id=489219023]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Text" type="Label" parent="." unique_id=1770699143]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "test"
+label_settings = SubResource("LabelSettings_lgvrk")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimeLeft" type="Timer" parent="." unique_id=1862092154]
+unique_name_in_owner = true
+wait_time = 4.0
+
+[node name="TimeToNext" type="Timer" parent="." unique_id=1786382569]
+unique_name_in_owner = true
