@@ -11,7 +11,6 @@ config_version=5
 [application]
 
 config/name="stroop"
-run/main_scene="uid://c740wwn0ljycp"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
